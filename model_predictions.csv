@@ -1,0 +1,10 @@
+document_id,predicted_entities,model
+ru-10,"PER, ORG, LOC, EVT",LogisticRegression
+ru-1000,"PER, ORG, LOC, EVT, PRO",LogisticRegression
+ru-1001,"PER, ORG, LOC, EVT",LogisticRegression
+ru-1004,"PER, ORG, LOC, EVT",LogisticRegression
+ru-1006,"PER, ORG, LOC, EVT, PRO",LogisticRegression
+ru-1017,"PER, ORG, LOC, EVT, PRO",LogisticRegression
+ru-1002,"PER, ORG, LOC, EVT, PRO",LogisticRegression
+ru-1003,"PER, ORG, LOC, EVT",LogisticRegression
+ru-1011,"PER, ORG, LOC, EVT",LogisticRegression
